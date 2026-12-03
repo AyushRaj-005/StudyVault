@@ -243,7 +243,7 @@ Building practical applications and exploring modern web technologies.
 
 [![GitHub](https://img.shields.io/badge/GitHub-AyushRaj--005-181717?style=for-the-badge&logo=github)](https://github.com/AyushRaj-005)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ayushraj05.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](http://ayushraj-codes-005.vercel.app/)
 
 </div>
 
